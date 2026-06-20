@@ -1,1 +1,4 @@
-
+Github {
+timeout=1.00
+namesrc="src"
+}
